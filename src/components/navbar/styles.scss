@@ -1,0 +1,160 @@
+@use "../../breakpoints" as *;
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 0 clamp(12px, 3vw, 40px);
+  margin: 8px auto;
+  color: var(--gray-head);
+  flex-wrap: wrap;
+  position: relative;
+
+  @include tablet {
+    justify-content: center;
+  }
+
+  @include mobile {
+    justify-content: space-between;
+    gap: 8px;
+    padding: 12px 16px;
+  }
+}
+
+.header a {
+  color: var(--gray-head);
+  text-decoration: none;
+}
+
+.logo-items {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+
+.logo-items img {
+  width: 30px;
+  height: 24px;
+
+  @include mobile {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+.head {
+  display: block;
+  font-weight: 600;
+  color: var(--gray-head);
+  font-size: clamp(0.9rem, 1.8vw, 1.5rem);
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(8px, 2vw, 20px);
+  flex-wrap: wrap;
+  padding: 0;
+  margin: 0;
+}
+
+.navbar li {
+  list-style-type: none;
+  font-size: clamp(0.7rem, 1vw, 1rem);
+}
+
+.navbar a {
+  color: black;
+  text-decoration: none;
+}
+
+.register {
+  background-color: var(--green-primary);
+  display: flex;
+  justify-content: center;
+  white-space: nowrap;
+  padding: 10px 14px;
+  border-radius: 5px;
+  max-width: 100%;
+
+  @include mobile {
+    padding: 8px 10px;
+    width: 100%;
+  }
+}
+
+.register:hover {
+  background-color: #388e3c;
+}
+
+.register a {
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: clamp(0.7rem, 1vw, 0.9rem);
+}
+
+.menu-toggle {
+  display: none;
+  border: none;
+  background: transparent;
+  color: var(--font-head);
+  font-size: 1.3rem;
+  cursor: pointer;
+  padding: 6px 8px;
+  line-height: 1;
+}
+
+@include mobile {
+  .header {
+    z-index: 20;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 30;
+  }
+
+  .navbar {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 16px;
+    right: 16px;
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px 18px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.97);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    z-index: 25;
+  }
+
+  .navbar.open {
+    display: flex;
+  }
+
+  .navbar li {
+    width: 100%;
+  }
+
+  .navbar a {
+    display: block;
+    width: 100%;
+    padding: 4px 0;
+    color: #1f1f1f;
+  }
+
+  .register {
+    width: 100%;
+  }
+}

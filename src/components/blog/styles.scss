@@ -1,0 +1,138 @@
+@use "../../breakpoints.scss" as *;
+
+.calendar {
+  display: flex;
+  justify-content: center;
+  margin-top: 110px;
+  gap: 24px;
+  align-items: center;
+
+  @include tablet {
+    margin-top: 80px;
+  }
+
+  @include mobile {
+    flex-direction: column;
+    align-items: center;
+    padding: 0 16px;
+    gap: 16px;
+    margin-top: 40px;
+  }
+}
+
+.calendar img {
+  width: 307.33px;
+  height: 301.67px;
+  margin-left: -120px;
+  margin-top: -70px;
+
+  @include tablet {
+    width: 200px;
+    height: 200px;
+    margin-left: -10px;
+    margin-top: -50px;
+  }
+
+  @include mobile {
+    width: min(100%, 220px);
+    height: auto;
+    margin: 0;
+  }
+}
+
+.cal {
+  display: flex;
+  margin-left: 70px;
+  align-items: center;
+  flex-direction: column;
+  max-width: 500px;
+
+  @include tablet {
+    margin-left: 0px;
+  }
+
+  @include mobile {
+    text-align: center;
+    margin-left: 0;
+    width: 100%;
+  }
+}
+
+.like {
+  font-weight: 600;
+  font-size: 25.06px;
+  line-height: 30.63px;
+  width: 418.33px;
+  height: 62;
+  margin-top: -40px;
+
+  @include tablet {
+    font-size: 14px;
+    line-height: 16px;
+    margin-top: -20px;
+  }
+
+  @include mobile {
+    font-size: clamp(1.2rem, 5vw, 2rem);
+    line-height: 1.25;
+    width: 100%;
+    height: auto;
+    margin-top: 0;
+  }
+}
+
+.justo {
+  font-weight: 400;
+  font-size: 9.74px;
+  width: 418.34px;
+  height: auto;
+  color: var(--font-gray);
+  margin-top: -10px;
+  line-height: 13.92px;
+
+  @include tablet {
+    font-size: 10px;
+    line-height: 12px;
+    margin-top: 10px;
+  }
+
+  @include mobile {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    width: 100%;
+    margin-top: 12px;
+    text-align: left;
+  }
+}
+
+.learn1 {
+  height: 36.49px;
+  box-sizing: border-box;
+  border: none;
+  background-color: var(--green-primary);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 4px;
+  padding: 12px 24px;
+  cursor: pointer;
+  margin-top: 20px;
+  margin-left: -300px;
+
+  @include tablet {
+    margin-left: 0px;
+  }
+
+  @include mobile {
+    display: flex;
+    width: auto;
+    font-size: 0.85rem;
+    height: auto;
+    white-space: nowrap;
+    margin-top: 16px;
+    align-items: center;
+    justify-content: center;
+    margin-left: 0;
+  }
+}
